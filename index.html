@@ -1,0 +1,109 @@
+<!DOCTYPE html><html lang="en">  <head>      <meta charset="UTF-8" />    
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />    
+  <title>Dark Fantasy Anime World</title>    
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">    
+  <style>    
+    * { margin: 0; padding: 0; box-sizing: border-box; }    
+    body {    
+      font-family: 'Cinzel', serif;    
+      background: radial-gradient(circle at top, #2b0033, #050008);    
+      color: #f2e9ff;    
+      overflow-x: hidden;    
+    }    
+    nav {    
+      position: fixed;    
+      top: 0; left: 0; width: 100%;    
+      padding: 15px 40px;    
+      display: flex; justify-content: space-between; align-items: center;    
+      background: rgba(0,0,0,0.6);    
+      backdrop-filter: blur(8px);    
+      z-index: 1000;    
+    }    
+    nav h1 { color: #d98cff; letter-spacing: 2px; }    
+    nav a {    
+      margin-left: 25px;    
+      color: #f2e9ff;    
+      text-decoration: none;    
+      transition: color 0.3s;    
+    }    
+    nav a:hover { color: #ff7ad9; }section {    
+  min-height: 100vh;    
+  padding: 120px 10% 80px;    
+  animation: fadeUp 1.2s ease forwards;    
+}    
+@keyframes fadeUp {    
+  from { opacity: 0; transform: translateY(40px); }    
+  to { opacity: 1; transform: translateY(0); }    
+}  .hero {  
+display: grid;  
+place-items: center;  
+text-align: center;  
+}  
+.hero h2 {  
+font-size: 3rem;  
+margin-bottom: 20px;  
+background: linear-gradient(90deg, #ff7ad9, #a855f7);  
+-webkit-background-clip: text;  
+-webkit-text-fill-color: transparent;  
+}  
+.hero p { max-width: 700px; opacity: 0.85; }  .cards {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 25px;
+margin-top: 50px;
+}
+.card {
+background: rgba(255,255,255,0.05);
+border-radius: 18px;
+padding: 25px;
+box-shadow: 0 0 30px rgba(168,85,247,0.2);
+transition: transform 0.4s, box-shadow 0.4s;
+}
+.card:hover {
+transform: translateY(-12px) scale(1.03);
+box-shadow: 0 0 45px rgba(255,122,217,0.4);
+}
+
+footer {
+text-align: center;
+padding: 30px;
+background: rgba(0,0,0,0.6);
+font-size: 0.9rem;
+opacity: 0.7;
+}
+
+  </style>    
+</head>    
+<body><nav>    
+  <h1>ANIME FANTASY</h1>    
+  <div>    
+    <a href="#home">Home</a>    
+    <a href="#world">World</a>    
+    <a href="#characters">Characters</a>    
+    <a href="#contact">Contact</a>    
+  </div>    
+</nav><section id="home" class="hero">    
+  <h2>Enter the Dark Fantasy Realm</h2>    
+  <p>A mysterious anime world filled with sorcerers, demons, dragons, and forbidden magic. This site is created to showcase an original fantasy anime universe.</p>    
+</section><section id="world">    
+  <h2>The World</h2>    
+  <div class="cards">    
+    <div class="card">Ancient kingdoms sealed by magic and cursed bloodlines.</div>    
+    <div class="card">Dark forests where demons whisper forgotten names.</div>    
+    <div class="card">Floating ruins powered by lost sorcery.</div>    
+  </div>    
+</section><section id="characters">    
+  <h2>Main Characters</h2>    
+  <div class="cards">    
+    <div class="card">🧙 Dark Sorcerer – born from betrayal and revenge.</div>    
+    <div class="card">🐉 Dragon King – ruler of the burning skies.</div>    
+    <div class="card">😈 Demon Lord – sealed beyond the void.</div>    
+  </div>    
+</section><section id="contact">    
+  <h2>Contact</h2>    
+  <p>If you like this fantasy world and want to know more, reach out and explore the darkness together.</p>    
+</section><footer>    
+  © 2026 Anime Fantasy World | Created for showcase    
+</footer></body>    
+</html>  
+This
